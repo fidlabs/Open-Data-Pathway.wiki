@@ -19,6 +19,11 @@ The source dataset must already be online - the allocator must be able to browse
 
 Applications from a client that the pathway has not already worked with must be for a dataset that is not currently presently stored on Filecoin. If a client has demonstrated their ability to host a dataset that is retrievable and meets pathway policies, they may then be approved to store a dataset already on Filecoin if currently stored copies are not accessible or the client demonstrates other deficiencies with the existing copies.
 
+# Usage of DataCap
+* There is an expiration date of three months on any allocation of DataCap. From an allocation date, we will measure three months time and if the allocation has not been used (open or closed status), the application will be closed and remaining DataCap removed.
+* The expectation when the complete amount of requested DataCap is allocated is that the client has completely finished onboarding their dataset and replicas. If a client receives a DataCap allocation, then closes their application before completion, they will be questioned as to why. Likewise, if a client receives a DataCap allocation and abandons the application and becomes completely non responsive, their GitHub ID will be flagged from any future participation in the pathway. 
+
+
 # Definitions
 * Retrieval refers to being able to view and download the whole data set
 * Open Data refers to data that is not encrypted
